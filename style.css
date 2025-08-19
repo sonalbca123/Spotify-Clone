@@ -1,0 +1,623 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*Header*/
+
+.header {
+    display: flex;
+    background-color: black;
+    align-items: center;
+    justify-content: space-between;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 80px;
+    z-index: 1000;
+}
+
+.home {
+    width: 30px;
+    margin-left: 30px;
+    background-color: rgba(69, 55, 55, 0.195);
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.search {
+    width: 30px;
+    margin-left: 30px;
+    background-color: rgba(69, 55, 55, 0.195);
+    border-radius: 30px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+}
+
+.playinput {
+    align-items: center;
+    position: relative;
+    display: flex;
+}
+
+.playinput input {
+    background-color: rgb(26, 26, 26);
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    margin: 20px;
+    margin-left: 15px;
+    width: 400px;
+    height: 40px;
+    padding-left: 40px;
+    color: white;
+    font-size: 20px;
+}
+
+.playinput input::placeholder {
+    font-size: 18px;
+    color: gray;
+    padding: 10px;
+}
+
+.playinput span {
+    position: absolute;
+    color: gray;
+    font-size: 30px;
+    pointer-events: none;
+    position: absolute;
+    left: 25px;
+
+}
+
+.logo {
+    width: 100px;
+    padding: 10px;
+}
+
+.invert {
+    filter: invert();
+}
+
+.button .premium button {
+    background-color: black;
+    outline: none;
+    border: none;
+    color: gray;
+    font-weight: bold;
+    font-size: 16px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.divider {
+    width: 1px;
+    height: 20px;
+    background-color: #ccc;
+    margin: 0 10px;
+}
+
+.installapp {
+    display: flex;
+    color: gray;
+    font-size: 15px;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    cursor: pointer;
+}
+
+.signup {
+    background-color: black;
+    outline: none;
+    border: none;
+    color: gray;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 25px;
+}
+
+.signup:hover {
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login {
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 30px;
+    width: 90px;
+    font-size: 15px;
+}
+
+.login:hover {
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.content {
+    display: flex;
+    background-color: black;
+    overflow: hidden;
+}
+
+/*Left Div*/
+
+.left {
+    background-color: rgb(26, 26, 26);
+    width: 30%;
+    margin-top: 10px;
+    padding: 20px;
+    color: white;
+    overflow-y: hidden;
+    left: 0;
+    z-index: 10;
+    border-radius: 25px;
+    position: fixed;
+    top: 70px;
+    height: calc(95vh - 70px);
+}
+
+.library {
+    display: flex;
+    justify-content: space-between;
+    font-size: 13px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.firstplaylist {
+    background-color: rgba(81, 76, 76, 0.427);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    line-height: 30px;
+    margin-top: 50px;
+}
+
+.createplaylist {
+    margin-top: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 145px;
+}
+
+.createplaylist:hover {
+    font-size: 16px;
+}
+
+.podcast {
+    background-color: rgba(81, 76, 76, 0.427);
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    line-height: 30px;
+}
+
+.browsepodcast {
+    margin-top: 10px;
+    border-radius: 20px;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.browsepodcast:hover {
+    font-size: 16px;
+}
+
+/*Left Footer*/
+
+.left-footer {
+    display: flex;
+    font-size: 15px;
+    gap: 20px;
+    color: gray;
+    padding: 10px 0;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+
+.left-footer a {
+    color: grey;
+    text-decoration-line: none;
+}
+
+.cookies a {
+    color: white;
+    text-decoration-line: none;
+}
+
+.cookies {
+    margin-top: 20px;
+}
+
+.cookies:hover {
+    text-decoration: underline;
+}
+
+.english button {
+    align-items: center;
+    display: flex;
+    margin-top: 20px;
+    border-radius: 20px;
+    background-color: rgba(81, 76, 76, 0.427);
+    color: white;
+    outline: none;
+    border: 1px solid white;
+    padding: 3px;
+    gap: 10px;
+    font-weight: bold;
+
+}
+
+/*Right div*/
+.right {
+    border-radius: 20px;
+    width: 70%;
+    background-color: rgba(55, 54, 54, 0.737);
+    margin-left: 33%;
+    padding-top: 20px;
+    height: calc(250vh - 70px);
+    margin-top: 80px;
+
+}
+
+/*Trending songs,Popular Radio,Popular Albums*/
+.trending .heading {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+}
+
+.trending {
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+
+}
+
+.heading h3 {
+    font-size: 30px;
+}
+
+.heading h3:hover {
+    text-decoration: underline;
+}
+
+.heading p {
+    color: gray;
+    font-weight: bold;
+}
+
+.heading p:hover {
+    text-decoration: underline;
+}
+
+.card-container {
+    display: flex;
+    line-height: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.trending-slider .card {
+    margin: 0 10px;
+}
+
+.card-container .card {
+    flex: 0 0 auto;
+}
+
+.trending .card {
+    width: 180px;
+    flex: 0 0 auto;
+    display: inline-block;
+    border-radius: 5px;
+    padding: 6px;
+}
+
+.trending .card :hover {
+    background-color: #201e1e;
+    transition: all 0.5 ease-in-out;
+}
+
+.card {
+    padding-top: 5px;
+    position: relative;
+}
+
+.card img {
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 5px;
+}
+
+.img-container {
+    position: relative;
+    width: 100%;
+}
+
+.imageplay .play {
+    bottom: 75px;
+    right: 5px;
+    border-radius: 50%;
+    background-color: #1fdf64;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.img-container:hover .play {
+    opacity: 1;
+    transform: scale(1.1);
+    font-weight: bold;
+    display: block;
+}
+
+.play:hover {
+    background-color: #1fdf64;
+}
+
+.img-container h5,
+p {
+    margin-top: 5px;
+}
+
+.writer {
+    color: rgb(182, 179, 179);
+}
+
+.img-container h5:hover,
+.img-container p:hover {
+    text-decoration: underline;
+}
+
+/*Popular artists*/
+.popular .heading {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+}
+
+.popular {
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+
+}
+
+.heading h3 {
+    font-size: 30px;
+}
+
+.heading h3:hover {
+    text-decoration: underline;
+}
+
+.heading p {
+    color: gray;
+    font-weight: bold;
+}
+
+.heading p:hover {
+    text-decoration: underline;
+}
+
+.card-container {
+    display: flex;
+    line-height: 20px;
+    flex-wrap: wrap;
+    margin: 30px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.card-container .card-popular {
+    flex: 0 0 auto;
+}
+
+.popular .card-popular {
+    width: 180px;
+    border-radius: 5px;
+    padding: 6px;
+
+}
+
+.popular .card-popular :hover {
+    background-color: #201e1e;
+    transition: all 0.5 ease-in-out;
+}
+
+.card-popular {
+    padding-top: 5px;
+    position: relative;
+    gap: 10px;
+}
+
+.card-popular img {
+    width: 100%;
+    object-fit: contain;
+    display: block;
+    border-radius: 50%;
+}
+
+.img-container {
+    position: relative;
+    width: 100%;
+}
+
+.imageplay .play {
+    bottom: 75px;
+    right: 5px;
+    border-radius: 50%;
+    background-color: #1fdf64;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    font-size: 30px;
+    color: black;
+    position: absolute;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out;
+}
+
+.img-container:hover .play {
+    opacity: 1;
+    transform: scale(1.1);
+    font-weight: bold;
+    display: block;
+}
+
+.play:hover {
+    background-color: #1fdf64;
+}
+
+.img-container h5,
+p {
+    margin-top: 5px;
+}
+
+.writer {
+    color: rgb(182, 179, 179);
+}
+
+.img-container h5:hover,
+.img-container p:hover {
+    text-decoration: underline;
+}
+
+/*Footer Section*/
+
+.footer .line {
+    border: 1px solid rgba(102, 101, 101, 0.755);
+    width: 100vw;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.footer-column {
+    width: 200px;
+}
+
+.footer-content h4 {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 30px;
+    margin-top: 20px;
+}
+
+.footer-column ul li {
+    color: rgba(221, 214, 214, 0.755);
+    margin: 10px;
+    font-size: 18px;
+}
+
+.footer-column ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.footer-column ul li a {
+    display: block;
+}
+
+.footer-column ul li:hover {
+    text-decoration: underline;
+    color: white;
+}
+
+.footer-social {
+    margin: 40px 30px 0 0;
+}
+
+.footer-social img {
+    border-radius: 50%;
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+}
+
+.footer-social a :hover {
+    width: 52px;
+}
+
+.footer .copy {
+    color: rgba(221, 214, 214, 0.755);
+}
+
+@media (max-width: 768px) {
+    .playinput input {
+        width: 200px;
+    }
+
+    .button {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .premium button {
+        font-size: 12px;
+    }
+
+    .footer-column {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .footer-social {
+        margin-top: 20px;
+        text-align: center;
+        width: 100%;
+    }
+
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+
+    .nav,
+    .button {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .right {
+        margin-top: 100px;
+    }
+}
